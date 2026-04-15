@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="API Callout Result">
+        
+        <template if:true={data}>
+            <pre>{data}</pre>
+        </template>
+
+        <template if:true={error}>
+            <div>Error: {error}</div>
+        </template>
+
+    </lightning-card>
+</template>
